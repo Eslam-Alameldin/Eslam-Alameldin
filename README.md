@@ -1,22 +1,41 @@
-# Eslam Alameldin
+<h1 align="center">Eslam Alameldin</h1>
 
-**Backend Engineer at Voltstack** · Egypt · [LinkedIn](https://www.linkedin.com/in/eslam-alameldin-00093316a/) · [LeetCode](https://leetcode.com/u/Eslam-Alameldin/)
+<p align="center">
+  <strong>Backend Engineer at Voltstack</strong> &nbsp;·&nbsp; Egypt<br>
+  <a href="https://www.linkedin.com/in/eslam-alameldin-00093316a/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/Eslam-Alameldin/">LeetCode</a>
+</p>
 
-I’ve been building software for merchants and marketplaces since 2023. I work primarily with **TypeScript, Node.js, and PostgreSQL**, designing APIs and data models for multi-tenant applications.
+I’ve been building software for merchants and marketplaces since 2023. I specialize in **TypeScript, Node.js, and PostgreSQL**, with a focus on API design and data isolation in multi-tenant applications.
+
+## Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,express" width="140" alt="Backend — TypeScript, Node.js, NestJS, Express" title="Backend — TypeScript, Node.js, NestJS, Express"> &nbsp;
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma" width="140" alt="Data — PostgreSQL, MySQL, MongoDB, Prisma" title="Data — PostgreSQL, MySQL, MongoDB, Prisma"> &nbsp;
+  <img src="https://skillicons.dev/icons?i=aws,firebase,docker,git" width="140" alt="Cloud and tools — AWS, Firebase, Docker, Git" title="Cloud and tools — AWS, Firebase, Docker, Git"> &nbsp;
+  <img src="https://skillicons.dev/icons?i=js,vue,vuetify,pinia" width="140" alt="Frontend — JavaScript, Vue, Vuetify, Pinia" title="Frontend — JavaScript, Vue, Vuetify, Pinia">
+</p>
 
 ## Selected work
 
-**[YallaBee](https://play.google.com/store/apps/details?id=com.voltstack.admin_yallabee) · Multi-tenant e-commerce**
+### [YallaBee](https://play.google.com/store/apps/details?id=com.voltstack.admin_yallabee) · Multi-tenant e-commerce
 
-I’m designing the backend so independent stores can share one platform while keeping their data separate. I model merchants, stores, and customer accounts in PostgreSQL and define how the NestJS API scopes each request to the right store.
+I’m designing a backend that lets independent stores share a platform while keeping their data separate. I model the relationships between merchants, stores, and customers and define which records each request can access.
 
-**[EventX](https://eventx.sa/) · Event services marketplace**
+`NestJS` `TypeScript` `PostgreSQL` `AWS`
 
-I modeled project requests and offers in Prisma and built NestJS APIs that let organizers request services, compare offers, and select a provider. I also used Firebase Cloud Messaging to notify users about new offers, messages, and project updates.
+### [EventX](https://eventx.sa/) · Event services marketplace
 
-**[NOQTA](https://noqta.ps/) · Merchant dashboard**
+I designed the data model and APIs that let organizers request services, compare offers, and select a provider. I also implemented push notifications for new offers, messages, and project updates.
 
-I built a Vue and TypeScript dashboard where merchants manage their catalog, process orders, and arrange shipping. I also implemented discount tools and sales reports.
+`NestJS` `Prisma` `PostgreSQL` `Firebase Cloud Messaging`
+
+### [NOQTA](https://noqta.ps/) · Merchant dashboard
+
+I built a dashboard where merchants manage their catalog, process orders, and arrange shipping. I also implemented discount tools and sales reports.
+
+`Vue.js` `TypeScript` `Vuetify` `Pinia`
 
 ## Public code
 
