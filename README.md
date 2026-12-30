@@ -1,34 +1,30 @@
-<h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=This+is+Eslam+Alameldin;Nice+to+meet+you+%F0%9F%91%8B&center=true&size=30">
-</h3>
+# Eslam Alameldin
 
-## Hi, :D
+**Backend Engineer at Voltstack** · Egypt · [LinkedIn](https://www.linkedin.com/in/eslam-alameldin-00093316a/) · [LeetCode](https://leetcode.com/u/Eslam-Alameldin/)
 
+I’ve been building software for merchants and marketplaces since 2023. I work primarily with **TypeScript, Node.js, and PostgreSQL**, designing APIs and data models for multi-tenant applications.
 
+## Selected work
 
-## Experience
-- Software Engineer at Treesal for IT Services and Consulting (Jan 2023 – Present)
-  - Designed and implemented RESTful APIs to enable seamless communication between frontend interfaces and backend systems using Node.js and Express.js and wrote  comprehensive technical documentation for those       APIs using Swagger.
-  - Contributed to build and implement dynamic, responsive, and visually appealing user interfaces using Vue.js ,Vuetify and pinia.
-    
-- AI-Assisted Software Developer
-  - Developed and optimized code in various languages, ensuring high-quality solutions.
-  - Created and refined prompts to guide AI models in generating accurate code explanations.
-  - Evaluated and improved AI-generated responses through iterative feedback.
-      
-## Education
-- Bachelor of Electronic Engineering, Computer Science and Engineering Department, 
- Faculty of Electronic Engineering, Menoufia University, Egypt  (Sep 2018 – Jul 2023)
-  - Grade: Excellent With Honor (Ranked 4 out of 110)
-- Nano Degree Program, Data Analysis Professional, Udacity ( Apr 2022 - May 2022)
-- Nano Degree Program, Data Analysis Challenger, Udacity  (Feb 2022 - Mar 2022)
-- Business Intelligence Development Training, Information technology Institute (ITI), Smart village, Egypt (Jul 2021 – August 2021)
+**[YallaBee](https://play.google.com/store/apps/details?id=com.voltstack.admin_yallabee) · Multi-tenant e-commerce**
 
-## Programming Languages
+I’m designing the backend so independent stores can share one platform while keeping their data separate. I model merchants, stores, and customer accounts in PostgreSQL and define how the NestJS API scopes each request to the right store.
 
+**[EventX](https://eventx.sa/) · Event services marketplace**
 
-[![My Skills](https://skillicons.dev/icons?i=nodejs,ts,cpp,js,python&perline=15)](https://skillicons.dev)
+I modeled project requests and offers in Prisma and built NestJS APIs that let organizers request services, compare offers, and select a provider. I also used Firebase Cloud Messaging to notify users about new offers, messages, and project updates.
 
-## Technologies
-![sdsd](https://skillicons.dev/icons?i=nodejs,express,nest,vue,vuetify,mysql,postgres,mongodb,docker,kubernetes,ts,prisma,git,postman,linux&perline=12)
+**[NOQTA](https://noqta.ps/) · Merchant dashboard**
 
+I built a Vue and TypeScript dashboard where merchants manage their catalog, process orders, and arrange shipping. I also implemented discount tools and sales reports.
+
+## Public code
+
+- **[E-commerce API](https://github.com/Eslam-Alameldin/E-commerce-RESTful-APIs)** · The [order service](https://github.com/Eslam-Alameldin/E-commerce-RESTful-APIs/blob/main/services/orderService.js) handles Stripe checkout events, creates orders, and applies bulk inventory updates to MongoDB.
+- **[ChatCord](https://github.com/Eslam-Alameldin/chatcord)** · The [Socket.IO server](https://github.com/Eslam-Alameldin/chatcord/blob/main/server.js) routes messages by room and updates the participant list as people join and leave.
+
+## Background
+
+Previously at **TreeSal**, I built REST APIs with Express, documented them with Swagger, and developed admin interfaces with Vue, Vuetify, and Pinia.
+
+I graduated with honors in Computer Science and Engineering from **Menoufia University**, ranking **4th in a class of 110**.
